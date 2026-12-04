@@ -1,4 +1,5 @@
-﻿using System;
+﻿
+using System;
 using System.Data;
 using System.Data.SqlClient;
 using System.Windows.Forms;
@@ -87,10 +88,11 @@ namespace Login_Form
             con.Open();
 
             SqlCommand cmd = new SqlCommand(
-                "INSERT INTO CustomerOrders VALUES (@username,@foodid,@foodname,@price,@quantity,@totalprice,@date)", con);
+                "INSERT INTO CustomerOrders " +
+                "(Username, FoodName, Price, OrderQuantity, TotalPrice, OrderDate) " +
+                "VALUES (@username, @foodname, @price, @quantity, @totalprice, @date)", con);
 
             cmd.Parameters.AddWithValue("@username", Form1.loggedInUsername);
-            cmd.Parameters.AddWithValue("@foodid", selectedFoodId);
             cmd.Parameters.AddWithValue("@foodname", txtFoodName.Text);
             cmd.Parameters.AddWithValue("@price", txtPrice.Text);
             cmd.Parameters.AddWithValue("@quantity", txtOrderQuantity.Text);

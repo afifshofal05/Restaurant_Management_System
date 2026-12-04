@@ -1,34 +1,34 @@
-Restaurant Management System
+# Flame Bites – Restaurant Management System
 
-A desktop-based Restaurant Management System developed using C# Windows Forms and SQL Server. The system provides separate interfaces for Admin and Customers, allowing efficient restaurant operations such as food management, order processing, customer management, and sales tracking.
+A desktop-based restaurant management application developed using C#
+Windows Forms and Microsoft SQL Server. It provides separate interfaces
+for administrators and customers to manage food items, process orders,
+manage customer records, and track sales.
 
-🚀 Features
+Developed as an academic course project for **Object-Oriented
+Programming 2 (OOP 2)** at American International University-Bangladesh
+(AIUB).
+
+## Features
 
 ### Admin Panel
-- Admin Login
-- Manage Foods
-  - Add Food
-  - Update Food
-  - Delete Food
-  - Change Food Availability Status
-- Manage Customers
-  - Add Customer
-  - Update Customer Information
-  - Delete Customer
-- Admin Profile Management
-- Daily Sales Dashboard
-- View Restaurant Sales Data
+
+- Admin login and profile management
+- Add, update, and delete food items
+- Change food availability status
+- Add, update, and delete customer records
+- Daily sales dashboard and restaurant sales data
 
 ### Customer Panel
-- Customer Registration & Login
-- View Profile
-- Update Profile
-- View Available Food Menu
-- Place Food Orders
-- Automatic Total Price Calculation
-- View Order History in Dashboard
 
-## 🛠️ Technologies Used
+- Customer registration and login
+- View and update profile
+- Browse available food items
+- Place food orders
+- Automatic total price calculation
+- View order history in the dashboard
+
+## Technologies Used
 
 - C#
 - .NET Windows Forms (WinForms)
@@ -36,58 +36,79 @@ A desktop-based Restaurant Management System developed using C# Windows Forms an
 - ADO.NET
 - Visual Studio
 
-## 🗄️ Database
+## Database
 
-Main Tables:
+The SQL Server database backup is located in the `Database_Backup`
+folder.
 
-- LoginTable
-- AdminManageFoods
-- CustomerOrders
+Main tables:
 
-## 📌 Concepts Implemented
+- `LoginTable`
+- `AdminManageFoods`
+- `CustomerOrders`
+
+## Concepts Implemented
 
 - Object-Oriented Programming (OOP)
-- CRUD Operations
-- Event-Driven Programming
-- Database Connectivity using ADO.NET
-- Form Navigation
-- Data Validation
-- SQL Queries
-- DataGridView Integration
+- CRUD operations
+- Event-driven programming
+- Database connectivity using ADO.NET
+- Form navigation and data validation
+- SQL queries
+- DataGridView integration
 
-## ⚙️ Installation
+## Installation and Setup
 
-1. Clone the repository
+### 1. Download the project
 
-```bash
-git clone https://github.com/yourusername/RestaurantManagementSystem.git
+Clone this repository using its GitHub Code menu, or download and
+extract the ZIP file.
+
+### 2. Restore the database
+
+1.  Open SQL Server Management Studio (SSMS) and connect to your SQL
+    Server instance.
+2.  Right-click **Databases** and select **Restore Database**.
+3.  Select **Device**, browse for the `.bak` file in `Database_Backup`,
+    and add it.
+4.  Set the destination database name to `RestaurantSystemDB`.
+5.  If necessary, adjust the destination data and log file paths under
+    **Files**.
+6.  Click **OK** to restore the database. Use a SQL Server version
+    compatible with the backup.
+
+### 3. Configure the connection string
+
+Open `Login_Form.slnx` in Visual Studio. Restore any required NuGet
+packages and ensure the .NET desktop development workload is installed.
+
+Update the application’s database connection string if necessary.
+Example for a local SQL Server Express instance using Windows
+authentication:
+
+``` text
+Data Source=.\SQLEXPRESS;Initial Catalog=RestaurantSystemDB;Integrated Security=True;TrustServerCertificate=True;
 ```
 
-2. Open the project in Visual Studio
+Adjust the server and database names to match your installation. Do not
+commit private credentials.
 
-3. Create a SQL Server database named:
+### 4. Run the application
 
-```sql
-RestaurantSystemDB
-```
-
-4. Execute the required SQL scripts to create tables
-
-5. Update the connection string if necessary
-
-```csharp
-Data Source=.\SQLEXPRESS;
-Initial Catalog=RestaurantSystemDB;
-Integrated Security=True;
-TrustServerCertificate=True
-```
-
-6. Run the project
+Build the solution and press `F5` in Visual Studio to start the
+application.
 
 ## Author
 
-Afif Ahmad Shofal
+**Afif Ahmad Shofal**  
+Department of Computer Science and Engineering  
+American International University-Bangladesh (AIUB)  
+Course: Object-Oriented Programming 2 (OOP 2)
 
-American International University-Bangladesh (AIUB)
+## License
 
-Department of Computer Science and Engineering
+Copyright © 2026 Afif Ahmad Shofal. All rights reserved.
+
+This project is published for portfolio, academic reference, and
+demonstration purposes. See the [LICENSE](LICENSE) file for usage
+restrictions.
