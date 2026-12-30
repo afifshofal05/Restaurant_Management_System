@@ -90,6 +90,6 @@ American International University-Bangladesh (AIUB)
 
 ## License
 
-Copyright © 2026 Afif Ahmad Shofal. All rights reserved.
+MIT License. See [LICENSE](LICENSE) for details.
 
-See the [LICENSE](LICENSE) file for usage restrictions.
+Copyright © 2026 Afif Ahmad Shofal. All rights reserved.
